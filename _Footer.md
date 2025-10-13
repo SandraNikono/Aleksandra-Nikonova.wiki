@@ -1,0 +1,1 @@
+Мои заметки и самоанализ [ссылка](https://docs.google.com/document/d/1CKyvCTfz_AymJgFUWDTtPaJRfgXKeGOa01vsPuDrAOU/edit?tab=t.0)
