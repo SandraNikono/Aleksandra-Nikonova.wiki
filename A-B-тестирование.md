@@ -14,3 +14,12 @@
 
 -- Карьерный цех 
 1. Проектируем A/B тест https://lib.careerfactory.ru/case/cm6jufmdk0002oy01de1ybxaa 
+
+
+
+***
+## Проектирование A/B теста
+
+<img width="440" height="247" alt="image" src="https://github.com/user-attachments/assets/188cc472-7f1d-422c-bef1-bd74c379e039" />
+
+
