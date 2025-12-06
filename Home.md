@@ -15,7 +15,13 @@ ______
 ____
 
 Планирование работы: 
-[PPTX PS](https://all_buckets.hb.ru-msk.vkcloud-storage.ru/productstar_product/52.%20%D0%A0%D0%B5%D0%B3%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82%20%D0%B8%20%D0%9A%D0%9F%D0%98/%D0%A0%D0%B5%D0%B3%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2%D1%8B%D1%85%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4.pdf): о чем: 1. Модель Кеневина для оперделения типа системы  2. DoD 3. Персональное планирование 4. Чек лист делегирования 5. Делегирование и 1-1 встречи
+[PPTX PS](https://all_buckets.hb.ru-msk.vkcloud-storage.ru/productstar_product/52.%20%D0%A0%D0%B5%D0%B3%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82%20%D0%B8%20%D0%9A%D0%9F%D0%98/%D0%A0%D0%B5%D0%B3%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2%D1%8B%D1%85%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4.pdf): 
+О чем преза по ссылке: 
+1. Модель Кеневина для оперделения типа системы  
+2. DoD 
+3. Персональное планирование 
+4. Чек лист делегирования 
+5. Делегирование и 1-1 встречи
 [Выполнение](https://docs.google.com/spreadsheets/d/18qGKWeqAn_IGg80qiepBZlfpcJKJw_-BEeS_EyznOvE/edit#gid=0) 
 
 
