@@ -19,3 +19,23 @@ ____
 
 
 
+
+
+
+
+
+
+
+________
+
+Книги 
+
+***
+Менеджмент:
+1. [Лидер и племя. 5 уровней корпоративной культуры. Дэйв Логан, Джон Кинг и Хэли Фишер-Райт ](https://www.mann-ivanov-ferber.ru/books/lider-i-plemya/)
+2. [Размышления о менеджменте. Ицхак Адизес](https://www.mann-ivanov-ferber.ru/books/razmyshlenija-o-menedzhmente/)
+
+***
+
+
+
