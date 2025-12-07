@@ -24,6 +24,8 @@ ____
 5. Делегирование и 1-1 встречи
 [Выполнение](https://docs.google.com/spreadsheets/d/18qGKWeqAn_IGg80qiepBZlfpcJKJw_-BEeS_EyznOvE/edit#gid=0) 
 
+Еженедельное планирование: Работа по OKR и KPI, Спринты в гибких методологиях, Проведение встреч с командой, Контроль продуктового плана, DOR и DOD: как использовать?, Метрики счастья и успеха команды [pptx PS](https://all_buckets.hb.ru-msk.vkcloud-storage.ru/productstar_product/49.%20%D0%95%D0%B6%D0%B5%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/_%D0%95%D0%B6%D0%B5%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.pdf)
+
 
 
 
